@@ -46,7 +46,7 @@ REQ-ONBOARD-009, REQ-NFR-001, REQ-NFR-002, REQ-NFR-003, REQ-NFR-004, REQ-NFR-008
 **Plans**: 5 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Project scaffold: Next.js 15, TypeScript, Tailwind CSS 4, Drizzle ORM, Better Auth, tRPC v11, shared utilities
+- [x] 01-01-PLAN.md — Project scaffold: Next.js 15, TypeScript, Tailwind CSS 4, Drizzle ORM, Better Auth, tRPC v11, shared utilities
 - [ ] 01-02-PLAN.md — Full database schema: all 8 phases of tables, RLS policies, indexes, Drizzle migration to Neon
 - [ ] 01-03-PLAN.md — Auth flows: register, login, logout, session persistence, middleware + server-component route protection
 - [ ] 01-04-PLAN.md — Onboarding flow: 3-screen wizard, goal/body/activity capture, calorie target seed, profile settings page
