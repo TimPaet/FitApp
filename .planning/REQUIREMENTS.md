@@ -237,7 +237,7 @@
 | REQ-AUTH-004 | Phase 1 — Foundation | Pending |
 | REQ-AUTH-005 | Phase 1 — Foundation | Pending |
 | REQ-AUTH-006 | Phase 1 — Foundation | Pending |
-| REQ-AUTH-007 | Phase 1 — Foundation | Pending |
+| REQ-AUTH-007 | Phase 1 — Foundation | Complete |
 | REQ-ONBOARD-001 | Phase 1 — Foundation | Pending |
 | REQ-ONBOARD-002 | Phase 1 — Foundation | Pending |
 | REQ-ONBOARD-003 | Phase 1 — Foundation | Pending |
@@ -248,10 +248,10 @@
 | REQ-ONBOARD-008 | Phase 1 — Foundation | Pending |
 | REQ-ONBOARD-009 | Phase 1 — Foundation | Pending |
 | REQ-NFR-001 | Phase 1 — Foundation | Pending |
-| REQ-NFR-002 | Phase 1 — Foundation | Pending |
-| REQ-NFR-003 | Phase 1 — Foundation | Pending |
+| REQ-NFR-002 | Phase 1 — Foundation | Complete |
+| REQ-NFR-003 | Phase 1 — Foundation | Complete |
 | REQ-NFR-004 | Phase 1 — Foundation | Complete (01-01) |
-| REQ-NFR-008 | Phase 1 — Foundation | Pending |
+| REQ-NFR-008 | Phase 1 — Foundation | Complete |
 | REQ-TRAIN-001 | Phase 2 — Workout Logging | Pending |
 | REQ-TRAIN-002 | Phase 2 — Workout Logging | Pending |
 | REQ-TRAIN-003 | Phase 2 — Workout Logging | Pending |

@@ -1,3 +1,16 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+status: unknown
+last_updated: "2026-02-27T09:12:09.482Z"
+progress:
+  total_phases: 1
+  completed_phases: 0
+  total_plans: 5
+  completed_plans: 3
+---
+
 # Project State
 
 ## Project Reference
@@ -33,6 +46,7 @@ Progress: [█░░░░░░░░░] 2%
 **Recent Trend:** 01-01 completed in 9 min (2 tasks, 26 files); 01-05 Task 1 in 2 min (3 files created)
 
 *Updated after each plan completion*
+| Phase 01-foundation P02 | 5 | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -55,6 +69,9 @@ Key decisions recorded during research and roadmap:
 - [01-05]: NEON_PROJECT_ID stored as GitHub Actions variable (not secret) — not sensitive data per Neon docs
 - [01-05]: DATABASE_URL not set manually in Vercel — auto-injected by Neon Vercel Integration per deployment
 - [01-05]: cancel-in-progress: true on PR migration concurrency group — prevents stale migrations on force pushes
+- [Phase 01-02]: Better Auth CLI cannot run without live DATABASE_URL — auth tables written manually as pgTable to match Better Auth 1.4 model schema (user/session/account/verification)
+- [Phase 01-02]: Better Auth drizzle adapter uses singular table names — exported schema variables must be user/session/account/verification (not users/sessions)
+- [Phase 01-02]: pg_trgm GIN index appended directly to generated migration SQL (not in schema TS) to avoid drizzle-kit generating a diff on next run
 
 ### Pending Todos
 
