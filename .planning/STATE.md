@@ -11,16 +11,16 @@ the combined data into personalised, actionable guidance toward each user's goal
 ## Current Position
 
 Phase: 1 of 8 (Foundation)
-Plan: 1 of 5 in current phase
-Status: In progress
-Last activity: 2026-02-27 — Plan 01-01 complete (scaffold + tRPC/Drizzle/Better Auth wiring)
+Plan: 5 of 5 in current phase
+Status: In progress — paused at checkpoint:human-action (Vercel/Neon setup required)
+Last activity: 2026-02-27 — Plan 01-05 Task 1 complete (vercel.json, GitHub Actions workflow, .gitignore created)
 
 Progress: [█░░░░░░░░░] 2%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
+- Total plans completed: 1 (01-05 paused at checkpoint — 1 task done, 2 pending human action)
 - Average duration: 9 min
 - Total execution time: 0.15 hours
 
@@ -30,7 +30,7 @@ Progress: [█░░░░░░░░░] 2%
 |-------|-------|-------|----------|
 | 01-foundation | 1 | 9 min | 9 min |
 
-**Recent Trend:** 01-01 completed in 9 min (2 tasks, 26 files)
+**Recent Trend:** 01-01 completed in 9 min (2 tasks, 26 files); 01-05 Task 1 in 2 min (3 files created)
 
 *Updated after each plan completion*
 
@@ -51,6 +51,10 @@ Key decisions recorded during research and roadmap:
 - [01-01]: Next.js 16 renames middleware to proxy — src/proxy.ts exports `proxy` function (not `middleware`)
 - [01-01]: Package named fittrack-ai (npm lowercase restriction prevents using directory name "Test")
 - [01-01]: Tailwind CSS 4 installed (CSS-first @import syntax, no tailwind.config.js)
+- [01-05]: Vercel region iad1 — matches Neon US East default to minimise serverless-to-DB latency
+- [01-05]: NEON_PROJECT_ID stored as GitHub Actions variable (not secret) — not sensitive data per Neon docs
+- [01-05]: DATABASE_URL not set manually in Vercel — auto-injected by Neon Vercel Integration per deployment
+- [01-05]: cancel-in-progress: true on PR migration concurrency group — prevents stale migrations on force pushes
 
 ### Pending Todos
 
@@ -66,5 +70,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-27
-Stopped at: Completed 01-foundation/01-01-PLAN.md (scaffold + wiring complete)
+Stopped at: 01-foundation/01-05-PLAN.md — checkpoint:human-action (connect Vercel project, install Neon integration, add GitHub secrets)
 Resume file: None

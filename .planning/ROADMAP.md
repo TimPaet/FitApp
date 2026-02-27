@@ -204,7 +204,7 @@ Phase 5 depends only on Phase 1 and could overlap with Phases 2-4 if needed.
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/5 | Planned | - |
+| 1. Foundation | 2/5 | In Progress|  |
 | 2. Workout Logging | 0/6 | Not started | - |
 | 3. Progress Tracking | 0/3 | Not started | - |
 | 4. Cardio Sessions | 0/2 | Not started | - |
